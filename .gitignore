@@ -1,0 +1,60 @@
+
+# =========================
+# Rust
+# =========================
+/target/
+Cargo.lock
+**/*.rs.bk
+
+# =========================
+# IDEs & Editors
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs & Debug
+# =========================
+*.log
+*.trace
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Arduino temporary files
+# =========================
+*.hex
+*.elf
+*.bin
+*.map
+*.d
+*.o
+*.a
+*.eep
+*.lst
+
+# Arduino build folders
+/build/
+arduino_build_*
+arduino_cache_*
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.old
+*.orig
